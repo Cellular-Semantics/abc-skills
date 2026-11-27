@@ -1,0 +1,18 @@
+{
+  "name": "abc-skills",
+  "owner": {
+    "name": "Cellular Semantics",
+    "url": "https://github.com/Cellular-Semantics"
+  },
+  "metadata": {
+    "description": "Agentic skills for reviewing cell-type annotations and ontology mappings in the Allen Brain Cell (ABC) Atlas.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "abc-tools",
+      "source": "./plugins/abc-tools",
+      "description": "List ABC Atlas datasets and taxonomy levels, read taxonomy trees and marker genes, count cells by region, donor or species, and check per-cell-type gene detection."
+    }
+  ]
+}

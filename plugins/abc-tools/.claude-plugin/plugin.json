@@ -1,0 +1,20 @@
+{
+  "name": "abc-tools",
+  "version": "0.1.0",
+  "description": "Find and assess cell-type annotations in the Allen Brain Cell (ABC) Atlas: list datasets and taxonomy levels, read taxonomy trees, accession ids and marker genes, count cells by region, donor or species, and check per-cell-type gene detection. For judging whether a BICAN taxonomy node and its Cell Ontology mapping are sound.",
+  "author": {
+    "name": "Cellular Semantics",
+    "url": "https://github.com/Cellular-Semantics"
+  },
+  "homepage": "https://github.com/Cellular-Semantics/abc-skills",
+  "repository": "https://github.com/Cellular-Semantics/abc-skills",
+  "license": "MIT",
+  "keywords": [
+    "single-cell",
+    "cell-annotation",
+    "cell-ontology",
+    "brain-map",
+    "abc-atlas",
+    "bican"
+  ]
+}

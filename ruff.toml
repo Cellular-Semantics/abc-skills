@@ -1,0 +1,17 @@
+line-length = 96
+target-version = "py311"
+
+[lint]
+select = ["E", "F", "I", "UP", "B", "SIM", "RUF"]
+ignore = [
+  "B008",
+  "E501",  # as in atlas-skills: scripts/versions.py is shared verbatim, and query bodies are long
+]
+
+[lint.per-file-ignores]
+"**/tests/**" = ["S101"]
+
+[lint.isort]
+# pytest puts `conftest` and sibling test modules on sys.path. Without this ruff
+# sorts them as third-party.
+known-first-party = ["abc_client", "conftest", "test_expression", "test_taxonomy"]

@@ -1,0 +1,33 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "abc-client"
+version = "0.1.0"
+description = "Read cell-type taxonomy, marker and expression evidence out of the Allen Brain Cell (ABC) Atlas via its public GraphQL API."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+authors = [{ name = "Cellular Semantics" }]
+keywords = ["single-cell", "cell-annotation", "cell-ontology", "brain-map", "abc-atlas"]
+# Left open on purpose: it is the set of CAs we trust, and a frozen copy goes stale.
+dependencies = ["certifi"]
+
+[project.scripts]
+abc-atlas = "abc_client.cli:main"
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[project.urls]
+Homepage = "https://github.com/Cellular-Semantics/abc-skills"
+Repository = "https://github.com/Cellular-Semantics/abc-skills"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/abc_client"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["live: hits the ABC Atlas API; excluded from CI"]
+addopts = "-m 'not live'"
